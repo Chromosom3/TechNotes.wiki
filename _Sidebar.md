@@ -8,7 +8,7 @@
 <summary>
 <a href="https://github.com/Chromosom3/TechNotes/wiki/Linux-&-Windows-Hardening">Linux & Windows Hardening</a>
 </summary>
-[Linux User Accounts](https://github.com/Chromosom3/TechNotes/wiki/Linux-User-Accounts-(SEC-300))
+[Linux User Accounts]("https://github.com/Chromosom3/TechNotes/wiki/Linux-User-Accounts-(SEC-300)")
 </details>
 <details>
 <summary>
