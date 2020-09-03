@@ -1,5 +1,0 @@
-# Chromsom3's Tech Wiki
-Welcome to my tech notes wiki! The purpose of this wiki is to have a place to post my notes and information related to my classes and projects.
-
-## Topics:
-SYS-255
