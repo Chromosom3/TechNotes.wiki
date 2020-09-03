@@ -1,38 +1,38 @@
 # Linux User Accounts
 
 ## Creating new user:
-**Command**: useradd
-**Switches**: 
-• -m : Adds (creates) user's home directory.
-• -d PATH : Specifies the path for the home directory
-• -k PATH : Specifies the skeleton directory. 
-• -s PATH : Specifies the shell the user is going to use.
-**Example**: useradd -m -d /home/dylan -k /etc/skel/ -s /bin/bash dylan
+**Command**: useradd\
+**Switches**:\ 
+• -m : Adds (creates) user's home directory.\
+• -d PATH : Specifies the path for the home directory\
+• -k PATH : Specifies the skeleton directory.\ 
+• -s PATH : Specifies the shell the user is going to use.\
+**Example**: useradd -m -d /home/dylan -k /etc/skel/ -s /bin/bash dylan\
 
 ## Password Information/Policy:
-**Command**: change USER
-**Switches**: 
-• -l : Lists
-**Example**: change -l dylan
+**Command**: change USER\
+**Switches**:\ 
+• -l : Lists\
+**Example**: change -l dylan\
 **More**: /etc/login.defs contains password max days, password min days, and warn age. /etc/default/useradd is the file that is read when a user is added. Video shows changing the shell from sh to bash. Making bash the default shell for new users. If you change #INACTIVE=-1 to INACTIVE=0 the account will no longer be able to login when the password expires. If you change the SKEL value you dont need to specify -k PATH.
 
 ## /etc/skel/:
-**Path**: /etc/skel/
+**Path**: /etc/skel/\
 **Description**: /etc/skel/ is the folder that contains any files or folders you want set up for users. Contains a minimum set of files (default files). Can add directories such as Downloads, Pictures, etc.)
 
 ## {} in mkdir:
-**Description**: When using mkdir you can specify multiple folders by using {}. The below command will create a Pictures folder and Documents folder in /etc/skel/
+**Description**: When using mkdir you can specify multiple folders by using {}. The below command will create a Pictures folder and Documents folder in /etc/skel/\
 **Example**: mkdir /etc/skel/{Pictures,Documents}
 
 ## List Directory:
-**Command**: ls
-**Switched**: 
-• -l : List content of directory.
-• -d : list permissions of the directory.
+**Command**: ls\
+**Switched**: \
+• -l : List content of directory.\
+• -d : list permissions of the directory.\
 **Example**: ls -ld /home/dylan
 
 ## Change File/Folder Permissions:
-**Command**: chmod PATH
-**Description**: Changes the permissions for a file or folder.  Can either use rwx or numbers for perms. See table below for numbers. 
-**Example**: chmod 700 /home/dylan
+**Command**: chmod PATH\
+**Description**: Changes the permissions for a file or folder.  Can either use rwx or numbers for perms. See table below for numbers.\ 
+**Example**: chmod 700 /home/dylan\
 ![Image](https://user-images.githubusercontent.com/36739730/92161128-28c9a080-edfe-11ea-8c9a-c9e62450e9e7.png)
