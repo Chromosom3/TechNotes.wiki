@@ -1,7 +1,7 @@
 # Linux User Accounts
 
 ## Creating new user:
-**Command**: useradd\
+**Command**: `useradd`
 **Switches**:
 * -m : Adds (creates) user's home directory.
 * -d PATH : Specifies the path for the home directory
