@@ -7,6 +7,7 @@
 * -d PATH : Specifies the path for the home directory
 * -k PATH : Specifies the skeleton directory.
 * -s PATH : Specifies the shell the user is going to use.
+
 **Example**: useradd -m -d /home/dylan -k /etc/skel/ -s /bin/bash dylan
 
 ## Password Information/Policy:
