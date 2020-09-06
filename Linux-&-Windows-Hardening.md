@@ -1,1 +1,6 @@
 # Linux & Windows Hardening (SEC-300)
+
+## Topics:
+<ul>
+<li><a href="https://github.com/Chromosom3/TechNotes/wiki/Linux-User-Accounts-(SEC-300)">Linux User Accounts</a></li>
+</ul>
