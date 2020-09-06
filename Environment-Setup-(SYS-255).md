@@ -9,7 +9,7 @@ This entry will be focused on the first labfor my Sysadmin & Net Services I (SYS
 Description: VMware has multiple virtualization software. VMware workstation runs on a workstation computer and is not an operating system. VMware ESXi is a server operating system that is used in enterprise environments (or if youre like me in your home lab). When you use vmware ESXi you can connect multiple host into one web interface using vSphere. vSphere is managed through a vCenter server (can be a VM or on bare metal). 
 
 
-**pfSense:**
+### **pfSense:**
 What is it?
 “pfSense is an open source firewall/router computer software distribution based on FreeBSD. It is installed on a physical computer or a virtual machine to make a dedicated firewall/router for a network.”
 
@@ -20,7 +20,7 @@ Password: pfsense
 **Note**: I used pfSense as a firewall/router for my home network. I ran it on bare metal using my r210 and had a VM for testing settings out. I replaced pfSense with my edge router x.
 
 
-**### Windows:**
+### **Windows:**
 **Commands Used:**
 whoami: Displays user and group information for the current user. 
 hostname: Displays the host name of a system.
