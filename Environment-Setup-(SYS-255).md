@@ -22,10 +22,10 @@ Password: pfsense
 
 ### **Windows:**
 **Commands Used:**
-whoami: Displays user and group information for the current user. 
-hostname: Displays the host name of a system.
-ping: verifies ip level connectivity to another TCP/IP computer using an ICMP echo request. 
-ipconfig: Displays all the current TCP/IP network configuration.
+*whoami: Displays user and group information for the current user. 
+*hostname: Displays the host name of a system.
+*ping: verifies ip level connectivity to another TCP/IP computer using an ICMP echo request. 
+*ipconfig: Displays all the current TCP/IP network configuration.
 
 **How to add a new user or modify local users and groups:**
    To create a new local user type “lusrmgr.msc” into the windows search bar. From there go to the users folder. Next right click and select new user. To modify an existing user just double click on them. If you go to the member of tab you can add and remove users from a group (You can also do this by double clicking on the group in the group section). 
