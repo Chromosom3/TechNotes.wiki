@@ -14,18 +14,19 @@ What is it?
 “pfSense is an open source firewall/router computer software distribution based on FreeBSD. It is installed on a physical computer or a virtual machine to make a dedicated firewall/router for a network.”
 
 default creds:
-User: admin
-Password: pfsense
+
+* **User**: admin
+* **Password**: pfsense
 
 **Note**: I used pfSense as a firewall/router for my home network. I ran it on bare metal using my r210 and had a VM for testing settings out. I replaced pfSense with my edge router x.
 
 
 ### **Windows:**
 **Commands Used:**
-*whoami: Displays user and group information for the current user. 
-*hostname: Displays the host name of a system.
-*ping: verifies ip level connectivity to another TCP/IP computer using an ICMP echo request. 
-*ipconfig: Displays all the current TCP/IP network configuration.
+* whoami: Displays user and group information for the current user. 
+* hostname: Displays the host name of a system.
+* ping: verifies ip level connectivity to another TCP/IP computer using an ICMP echo request. 
+* ipconfig: Displays all the current TCP/IP network configuration.
 
 **How to add a new user or modify local users and groups:**
    To create a new local user type “lusrmgr.msc” into the windows search bar. From there go to the users folder. Next right click and select new user. To modify an existing user just double click on them. If you go to the member of tab you can add and remove users from a group (You can also do this by double clicking on the group in the group section). 
