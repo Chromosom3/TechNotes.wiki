@@ -1,4 +1,4 @@
-# ADDS and DNS
+# ADDS and DNS Setup
 
 ## Setting Up ADDS:
 To install Active Directory Domain Services on a windows server you need to open server manager. Then go to manage, add roles and features, then select role based installation. On the next screen select Active Directory Domain Services and click continue through the wizzard. Once the role is installed you will get a post deployment configuration notification in server manager. Click the notification and promote the server to a domain controller. A wizzard will come up and you will provide the appropriate forest/ddomain information. Be sure to note down your DSRM password as it would be used to recover the directory in case of error. You may see an error about DNS if you dont have existing DNS servers or are uing a .local or some other non TLD. Continue and restart the server to finish the configuration.
