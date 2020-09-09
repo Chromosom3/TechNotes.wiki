@@ -5,8 +5,15 @@
 This entry will be focused on the first labfor my Sysadmin & Net Services I (SYS-255) class. In this I worked with two VMs on a vSphere host.  The first step was configuring the VMs to be on the right virtual network. the first VM, fw01, had two virtual NICs. One to simulate a WAN connection and an other for a lan connection. I ensured these were connected to the appropriate virtual network. Next I went into the fw01 vm and configured the interface IPs. After that I began working with the second VM, the windows 10 box, wks01. I created a new admin user and then configured the ethernet adapter option so I would be on the right subnet since the pfsense box didnt have an active dhcp server. One the two devices could communicate I completed some configuration of the pfsense box via the web gui throuhg the windows vm.
 
 
+
+***
+
+
 ### **VMware:**
 Description: VMware has multiple virtualization software. VMware workstation runs on a workstation computer and is not an operating system. VMware ESXi is a server operating system that is used in enterprise environments (or if youre like me in your home lab). When you use vmware ESXi you can connect multiple host into one web interface using vSphere. vSphere is managed through a vCenter server (can be a VM or on bare metal). 
+
+
+***
 
 
 ### **pfSense:**
@@ -19,6 +26,9 @@ default creds:
 * **Password**: pfsense
 
 **Note**: I used pfSense as a firewall/router for my home network. I ran it on bare metal using my r210 and had a VM for testing settings out. I replaced pfSense with my edge router x.
+
+
+***
 
 
 ### **Windows:**
