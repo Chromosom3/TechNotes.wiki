@@ -11,6 +11,10 @@
 
 **Example**: `useradd -m -d /home/dylan -k /etc/skel/ -s /bin/bash dylan`
 
+
+***
+
+
 ## Password Information/Policy:
 **Command**: `change USER`
 
@@ -21,14 +25,26 @@
 
 **More**: /etc/login.defs contains password max days, password min days, and warn age. /etc/default/useradd is the file that is read when a user is added. Video shows changing the shell from sh to bash. Making bash the default shell for new users. If you change #INACTIVE=-1 to INACTIVE=0 the account will no longer be able to login when the password expires. If you change the SKEL value you dont need to specify -k PATH.
 
+
+***
+
+
 ## /etc/skel/:
 **Path**: `/etc/skel/`
 
 **Description**: /etc/skel/ is the folder that contains any files or folders you want set up for users. Contains a minimum set of files (default files). Can add directories such as Downloads, Pictures, etc.)
 
+
+***
+
+
 ## {} in mkdir:
 **Description**: When using mkdir you can specify multiple folders by using {}. The below command will create a Pictures folder and Documents folder in /etc/skel/\
 **Example**: `mkdir /etc/skel/{Pictures,Documents}`
+
+
+***
+
 
 ## List Directory:
 **Command**: `ls`
@@ -38,6 +54,10 @@
 * -d : list permissions of the directory.
 
 **Example**: `ls -ld /home/dylan`
+
+
+***
+
 
 ## Change File/Folder Permissions:
 **Command**: `chmod PATH`
