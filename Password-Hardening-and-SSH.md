@@ -12,6 +12,10 @@ Edit the `/etc/issue.net` file to have the desired logon banner you want. If you
 
 **Note**: For changes to take effect you must reload SSH using `/etc/init.d/ssh reload`
 
+
+***
+
+
 ## Configuring Password Complexity
 First, you must ensure the following software is downloaded on the system:
 * `libpam-pwquality`
