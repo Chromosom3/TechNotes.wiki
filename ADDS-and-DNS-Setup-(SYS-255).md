@@ -5,8 +5,15 @@ To install Active Directory Domain Services on a windows server you need to open
 
 ***Look into DSRM**
 
+
+***
+
+
 ## Setting Up DNS:
 Once the server restarts you can begin configruing DNS. Once a device gets added to the domain it should automatically create a A record for the system. You should at least see the domain controller as an A record in the DNS server. It would be found under Forward lookup zone your domain name. You will also want to configure a reverse look up zone. To do this go to reverse lookup zones and right click select new zone. From there you can use the defaults and then specify the network ID. The network for this lab is 10.0.5.0/24 so you would just put “10.0.5” as the network ID. To easily create pointer records (PTR) you can find the A record and unlick the update poiunter record then hit apply. Then recheck the box and hit apply. That will create a pointer simply and effectivly. 
+
+
+***
 
 
 ## Connecting to the Domain:
