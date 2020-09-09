@@ -36,6 +36,10 @@ Navigate to `/etc/pam.d/common-password` to adjust settings. Some examples are a
 
 You can check `/var/log/auth.log` for errors if you mess up the config.
 
+
+***
+
+
 ## Configuring Account Lockouts
 **Important**: Backup `/etc/pam.d/common-auth` before continuing!
 Create a section in `/etc/pam.d/common-auth` for Pam Tally. Make settings auth required so the module has to be successful before it looks at other modules. Make sure its before other modules.
@@ -53,6 +57,10 @@ Settings to put in the file:
 * `pam_tally2 -u duane --reset` : resets failures to zero (unlocks the account).
 * `pam_tally2 -h` : Get help with tally
 
+
+***
+
+
 ## TCP Wrappers with SSH
 To enable TCP wrappers you need to edit `/etc/hosts.allow`. **It is very important to know what programs are using TCP wrappers or you may drop connections and disable network connections.** 
 
@@ -66,6 +74,10 @@ Once you configure `host.allow` you need to configure `/etc/host.deny`.
 **Example Config**:
 `ALL : ALL`
 **Notes**: This is the default and will drop all services with TCP wrappers. Paranoid instead of ALL for the second option will do a reverse lookup of the IP and see what domain it is coming from and deny if the domain doesn't match it will drop the connection. Only really for high-risk systems. 
+
+
+***
+
 
 ## Troubleshooting: 
 Search `/var/log/auth.log` for the following errors to troubleshoot issues. 
