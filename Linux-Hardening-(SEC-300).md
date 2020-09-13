@@ -116,25 +116,21 @@ Fail2ban configuration file is located at `/etc/fail2ban/jail.conf`. However you
 
 ## Checking The System:
 The following command will search the `/etc/shadow` file and sees if any user does not have a password set. The `/etc/shadow` file contains all users and their password hashes. Only root and edit this file. This command should return no results. If results are returned those users do not have a password set and can log on without using one. This may mean your system has been compromised.
-
-`awk -F: ` ( $2 == “” )  { print } ` /etc/shadow`
-
+```
+awk -F: ` ( $2 == “” )  { print } ` /etc/shadow
+```
  
 The following command will search the `/etc/passwd` file and checks if any user has an ID of 0. The `/etc/shadow` file contains all users and their password hashes. Only root should be returned! If anything other than root is retured it may mean your system has been compromised.
-
-`awk -F: ` ( $3 == “0” )  { print } ` /etc/passwd`
-
-
+```
+awk -F: ` ( $3 == “0” )  { print } ` /etc/passwd
+```
 The following command can be used to view enabled services on the machine. This command is for debian based systems as it uses `systemctl`. For redhat/centos use chkconfig command. You shoudl review these services and disable anything that should not be running. 
-
 `systemctl list-unit-files --type=service | grep enable `
 
 The following command will list listening sockets. Some programs may hide themselves from netsat and other software. ss runs at a lower level and can find these programs. 
-
 `ss -tulpn`
 
 The following shows open ports, file, and devices associated with a process. Good for a forensics analysist.
-
 `lsof -i -n`
 or specify pid
 `lsof -p PID -n `
