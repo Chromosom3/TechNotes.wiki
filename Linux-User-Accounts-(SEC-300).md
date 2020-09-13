@@ -11,6 +11,8 @@
 
 **Example**: `useradd -m -d /home/dylan -k /etc/skel/ -s /bin/bash dylan`
 
+Default values are stored in `/etc/default/useradd`
+
 
 ***
 
