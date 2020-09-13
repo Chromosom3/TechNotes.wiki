@@ -18,12 +18,12 @@ Default values are stored in `/etc/default/useradd`
 
 
 ## Password Information/Policy:
-**Command**: `change USER`
+**Command**: `chage USER`
 
 **Switches**: 
 * -l : Lists
 
-**Example**: `change -l dylan`
+**Example**: `chage -l dylan`
 
 **More**: /etc/login.defs contains password max days, password min days, and warn age. /etc/default/useradd is the file that is read when a user is added. Video shows changing the shell from sh to bash. Making bash the default shell for new users. If you change #INACTIVE=-1 to INACTIVE=0 the account will no longer be able to login when the password expires. If you change the SKEL value you dont need to specify -k PATH.
 
