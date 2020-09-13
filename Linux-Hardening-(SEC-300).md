@@ -141,7 +141,7 @@ or specify pid
 
 
 ### Example Security Check file:
-`
+```
 echo “Checking for users with no password, should return nothing.”
 awk -F: ` ( $2 == “” )  { print } ` /etc/shadow
 echo “Checking for users with uid of 0, should only return root.”
@@ -152,7 +152,7 @@ echo “Open Network Sockets: ”
 ss -tulpn
 echo “Listing files opened by processes.”
 lsof -i -n
-`
+```
 
 
 ***
