@@ -36,55 +36,56 @@ USER_ALIAS HOST_ALIAS = NOPASSWD: CMND_ALIAS
 ![Example-Config](https://user-images.githubusercontent.com/36739730/93027830-a8652580-f5dd-11ea-86dc-f5c0d087c097.png)
 
 
+```
+#
+# This file MUST be edited with the 'visudo' command as root.
+#
+# Please consider adding local content in /etc/sudoers.d/ instead of
+# directly modifying this file.
+#
+# See the man page for details on how to write a sudoers file.
+#
+Defaults        env_reset
+Defaults        mail_badpass
+Defaults        secure_path="/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/snap/bin"
 
-`#`
-`# This file MUST be edited with the 'visudo' command as root.`
-`#`
-`# Please consider adding local content in /etc/sudoers.d/ instead of`
-`# directly modifying this file.`
-`#`
-`# See the man page for details on how to write a sudoers file.`
-`#`
-`Defaults        env_reset`
-`Defaults        mail_badpass`
-`Defaults        secure_path="/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/snap/bin"`
+# Host alias specification
 
-`# Host alias specification`
-
-`# User alias specification`
-`User_Alias      MAILADMIN = joe, linda`
-`User_Alias      MAILADMIN2 = linda`
-`User_Alias      WEBADMIN = joe`
-`User_Alias      POWERUSER = tracy`
-
-
-
-`# Cmnd alias specification`
-`Cmnd_Alias      MANAGEMAIL = /bin/systemctl restart postfix`
-`Cmnd_Alias      MANAGEMAIL2 = /bin/systemctl stop postfix, /bin/systemctl start postfix`
-`Cmnd_Alias      MANAGEWEB = /bin/systemctl restart apache2, /bin/systemctl stop apache2, /bin/systemctl start apache2`
-`Cmnd_Alias      WEBSOCKETS = /usr/bin/lsof -i -n, /bin/netstat -pan`
-`Cmnd_Alias      PASSCHANGE = /usr/bin/passwd [A-Za-z]*, !/usr/bin/passwd *root*`
-`Cmnd_Alias      MODIFYUSERS = /usr/bin/chage, /usr/sbin/useradd`
+# User alias specification
+User_Alias      MAILADMIN = joe, linda
+User_Alias      MAILADMIN2 = linda
+User_Alias      WEBADMIN = joe
+User_Alias      POWERUSER = tracy
 
 
-`# User privilege specification`
-`root    ALL=(ALL:ALL) ALL`
 
-`# Members of the admin group may gain root privileges`
-`%admin ALL=(ALL) ALL`
-
-`# Allow members of group sudo to execute any command`
-`%sudo   ALL=(ALL:ALL) ALL`
-
-`# See sudoers(5) for more information on "#include" directives:`
-`MAILADMIN ALL = MANAGEMAIL`
-`MAILADMIN2 ALL = MANAGEMAIL2`
-`WEBADMIN ALL = MANAGEWEB`
-`POWERUSER ALL = PASSCHANGE, MODIFYUSERS`
+# Cmnd alias specification
+Cmnd_Alias      MANAGEMAIL = /bin/systemctl restart postfix
+Cmnd_Alias      MANAGEMAIL2 = /bin/systemctl stop postfix, /bin/systemctl start postfix
+Cmnd_Alias      MANAGEWEB = /bin/systemctl restart apache2, /bin/systemctl stop apache2, /bin/systemctl start apache2
+Cmnd_Alias      WEBSOCKETS = /usr/bin/lsof -i -n, /bin/netstat -pan
+Cmnd_Alias      PASSCHANGE = /usr/bin/passwd [A-Za-z]*, !/usr/bin/passwd *root*
+Cmnd_Alias      MODIFYUSERS = /usr/bin/chage, /usr/sbin/useradd
 
 
-`#includedir /etc/sudoers.d`
+# User privilege specification
+root    ALL=(ALL:ALL) ALL
+
+# Members of the admin group may gain root privileges
+%admin ALL=(ALL) ALL
+
+# Allow members of group sudo to execute any command
+%sudo   ALL=(ALL:ALL) ALL
+
+# See sudoers(5) for more information on "#include" directives:
+MAILADMIN ALL = MANAGEMAIL
+MAILADMIN2 ALL = MANAGEMAIL2
+WEBADMIN ALL = MANAGEWEB
+POWERUSER ALL = PASSCHANGE, MODIFYUSERS
+
+
+#includedir /etc/sudoers.d
+```
 
 
 
