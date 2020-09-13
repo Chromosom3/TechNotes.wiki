@@ -128,11 +128,15 @@ The following command can be used to view enabled services on the machine. This 
 `systemctl list-unit-files --type=service | grep enable `
 
 The following command will list listening sockets. Some programs may hide themselves from netsat and other software. ss runs at a lower level and can find these programs. 
+
 `ss -tulpn`
 
 The following shows open ports, file, and devices associated with a process. Good for a forensics analysist.
+
 `lsof -i -n`
+
 or specify pid
+
 `lsof -p PID -n `
 
 
