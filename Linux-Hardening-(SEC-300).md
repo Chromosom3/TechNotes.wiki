@@ -167,5 +167,7 @@ If you mess up do `sudo apt purge logwatch postfix`
 
 ### Resources: 
 [Ubuntu Documentation](https://help.ubuntu.com/community/Logwatch)
+
 [Digital Ocean Guide](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-logwatch-log-analyzer-and-reporter-on-a-vps)
+
 [Techrepublic Guide](https://www.techrepublic.com/article/how-to-install-and-use-logwatch-on-linux/)
