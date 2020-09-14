@@ -9,22 +9,22 @@
 #### Mail Badpass:
 mail_badpass is used to email someone when an incorrect sudo password is given. This is used depending on your risk tolerance. When someone fails the password there will be a log created either way.
 
-### Secure Path
+#### Secure Path
 Secure_path is used to restrict where sudo commands can be ran. If the path is not in secure path then the user can not run a command located there. 
 
-### Insults:
+#### Insults:
 insults is a silly option for sudo. If a user provides an incorect password then it will present what ever insult message you specifiy. 
 
-### Host Alias:
+#### Host Alias:
 Host_Alias provides host in the orgination (FQDN, IP, or Subnet) that sudo user can run sudo on the system. Can use this to configure one file and post to all systems on the network. 
 
-### User Alias:
+#### User Alias:
 User_Alias is user permissions for sudo. You can set multiple users to one variable kinda like a group. This is good in orgs that have dosen of users that you may identify specific users that can preform specific commands on the system.
 
-### Command Alias:
+#### Command Alias:
 Cmnd_Alias allows certain commands to be run. The commands are stored in a variable. Format: VAR = COMMAND, OTHER COMMANDS, !NOT ALLOWED TO RUN THIS ONE
 
-### Assigning Permissions to Users and Groups:
+#### Assigning Permissions to Users and Groups:
 %GROUP HOST_ALIAS = (COMMAND) AS
 `%sudo ALL=(ALL:ALL) ALL`
 
@@ -32,7 +32,7 @@ USER_ALIAS HOST_ALIAS = NOPASSWD: CMND_ALIAS
 `WEBADMIN OTHER = NOPASSWD: APACHE`
 `WEBADMIN SYSTEM = PASSCHANGE`
 
-### Example Config:
+#### Example Config:
 ![Example-Config](https://user-images.githubusercontent.com/36739730/93027830-a8652580-f5dd-11ea-86dc-f5c0d087c097.png)
 
 
@@ -96,7 +96,7 @@ POWERUSER ALL = PASSCHANGE, MODIFYUSERS
 ### Uncomplicated Firewall
 These notes are based on using ufw (Uncomplicated Firewall). To download ufw simply run `sudo apt install ufw -y`. This (ufw) helps you manage ip tables rules. Ip tables is the default firewall on liniux systems. 
 
-### Commands:
+#### Commands:
 `ufw status` - Checks the status of ufw. 
 `ufw default deny incoming` - Sets the default rule to deny all incomming traffic.
 `ufw default allow outgoing` - Sets the default rule to allow all outgoing traffic. .
@@ -140,7 +140,7 @@ or specify pid
 `lsof -p PID -n `
 
 
-### Example Security Check file:
+#### Example Security Check file:
 ```
 echo “Checking for users with no password, should return nothing.”
 awk -F: ` ( $2 == “” )  { print } ` /etc/shadow
@@ -161,17 +161,17 @@ lsof -i -n
 ## Logwatch:
 Logwatch monitors the system log files and emails the administrator a break down of the logs. Logwatch can be configured to send logs on a set time base as well as how detailed the logs are. If you want to configure logwatch navigate to `/usr/share/logwatch/default.conf/logwatch.conf`.
 
-### Install Process:
+#### Install Process:
 First run the command: `sudo apt install logwatch -y`
 Keep the settings default for postfix except for selecting satalite and then specify the address `dime.champlain.edu`
 If you mess up do `sudo apt purge logwatch postfix`
 
-### Resources: 
+##### Resources: 
 [Ubuntu Documentation](https://help.ubuntu.com/community/Logwatch)
 
 [Digital Ocean Guide](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-logwatch-log-analyzer-and-reporter-on-a-vps)
 
 [Techrepublic Guide](https://www.techrepublic.com/article/how-to-install-and-use-logwatch-on-linux/)
 
-### Example Email:
+#### Example Email:
 ![Email](https://user-images.githubusercontent.com/36739730/93028667-47405080-f5e3-11ea-9d94-be898e9244f7.png)
