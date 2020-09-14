@@ -6,7 +6,7 @@
 ## Sudo
 **Note**: To edit sudo user file you must use `visudo`.
 
-### Mail Badpass:
+#### Mail Badpass:
 mail_badpass is used to email someone when an incorrect sudo password is given. This is used depending on your risk tolerance. When someone fails the password there will be a log created either way.
 
 ### Secure Path
