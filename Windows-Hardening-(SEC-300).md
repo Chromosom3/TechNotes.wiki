@@ -3,13 +3,16 @@
 
 ## Account Policy:
 **Command**: `net accounts`
+
 _Description_: List the current system account policies.
 
 
 
 Changing Password:
 Open Command Prompt as administrator. Then use the following command.
+
 **Command**: `net USERNAME *`
+
 _Example_: `net sys140 *`
 
 ### Changing the Password Policy:
