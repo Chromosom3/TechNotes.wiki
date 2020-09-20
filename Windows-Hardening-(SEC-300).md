@@ -66,9 +66,11 @@ _Policies_:
 * **Interactive logon: Number of previous logons to cache**: Good in a domain environment. Caches user logons in case domain isnt reachable.
 
 _Example Log on Message_:
+
 ![Banner](https://user-images.githubusercontent.com/36739730/93693461-29388b80-face-11ea-963d-bedbe5843bcb.png)
 
 _Example Accounts (Renamed Admin and Guest)_:
+
 ![AccountChange](https://user-images.githubusercontent.com/36739730/93693459-29388b80-face-11ea-9bab-05082526759d.png)
 
 ## Windows Defender:
