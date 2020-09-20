@@ -64,6 +64,7 @@ _Policies_:
 * **Interactive logon: Message title for users attempting to log on**: Title of the logon message. For this lab we put “!!!SECURITY WARNING!!!”
 * **Interactive logon: Message text for users attempting to log on**: Text of the logon message. For this lab we put “You are accessing a private system. Any activity will be logged, any attempts to bypass security restrictions will be reported to law enforcement.”
 * **Interactive logon: Number of previous logons to cache**: Good in a domain environment. Caches user logons in case domain isnt reachable.
+
 _Example Log on Message_:
 ![Banner](https://user-images.githubusercontent.com/36739730/93693461-29388b80-face-11ea-963d-bedbe5843bcb.png)
 
@@ -89,6 +90,7 @@ _Example of Blocking a program_:
 ![BlockApp](https://user-images.githubusercontent.com/36739730/93693462-29d12200-face-11ea-8c15-1e118f8230b2.png)
 
 _Example of allowing a program_:
+
 ![AllowApp](https://user-images.githubusercontent.com/36739730/93693460-29388b80-face-11ea-9b69-8c9e1441b38c.png)
 
 
