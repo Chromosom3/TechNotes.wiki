@@ -84,9 +84,11 @@ You should ensure that your system has been scanned recently. If you want to cha
 * **Exclusions**: Allows you to make exclusions for windows defender protection.
 
 _Example of Controlled Folder Access_:
+
 ![Ransomeware](https://user-images.githubusercontent.com/36739730/93693463-29d12200-face-11ea-92b8-acf1c0006055.png)
 
 _Example of Blocking a program_:
+
 ![BlockApp](https://user-images.githubusercontent.com/36739730/93693462-29d12200-face-11ea-8c15-1e118f8230b2.png)
 
 _Example of allowing a program_:
