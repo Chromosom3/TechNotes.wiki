@@ -30,5 +30,5 @@ To set the hostname you can use the following command:
 
 
 ## Adding a User
-For this lab we needed to create a privilaged user. For more indepth information on adding a user account and securing them click [here](href="https://github.com/Chromosom3/TechNotes/wiki/Linux-User-Accounts-(SEC-300)). Simply for this lab all you need to do is create a new user using the useradd command, set a password with the passwd command, and then add the user to the wheel (admin) group using usermod -aG wheel username. 
+For this lab we needed to create a privilaged user. For more indepth information on adding a user account and securing them click [here](https://github.com/Chromosom3/TechNotes/wiki/Linux-User-Accounts-(SEC-300)). Simply for this lab all you need to do is create a new user using the useradd command, set a password with the passwd command, and then add the user to the wheel (admin) group using usermod -aG wheel username. 
 
