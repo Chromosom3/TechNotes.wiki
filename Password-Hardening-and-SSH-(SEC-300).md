@@ -1,6 +1,13 @@
 # Password Hardening and SSH
 
 
+## Disable Root SSH
+Open the `/etc/ssh/sshd_config` file and either un-comment and change the value for `PermitRootLogin` from `Yes` to `no`. This will prevent the root from connecting via SSH. If you need to do any privileged tasks via SSH you can use either `sudo` or `su`. If you want to disable SSH for other users you can do `DenyUsers $username` where $username is the user you want to restrict. If you want to deny SSH for a group you can do `DenyGroups $group` where $group is the group you want to prevent. Make sure to run `systemctl restart sshd` for changes to take place. If you use `cat /var/log/security | grep "not met"` you should see root being prevented from logging on via SSH. 
+
+
+***
+
+
 ## Change logon Banner
 Edit the `/etc/issue.net` file to have the desired logon banner you want. If you want the message displayed on SSH connections you must also edit `/etc/ssh/sshd_config` and change the value of Banner to be `/etc/issue.net`.
 
