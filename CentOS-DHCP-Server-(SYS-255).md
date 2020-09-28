@@ -46,3 +46,28 @@ We are going to want to test that our server is working and assigning addresses 
 
 
 ## DHCP RFC ([RFC-2131](https://tools.ietf.org/html/rfc2131))
+
+### Terminology
+* DHCP Client: The DCHP Client is the internet host (system)that is using DHCP to obtain configuration. 
+* DHCP Server: The DHCP Server is the internet host (system) that returns a configuration to DHCP clients. 
+* Boot Relay Agent: The Boot Relay Agent is an internet host (system) that passes a DHCP message between the clients and the servers.
+* Binding: Binding is a collection of configuration parameters (at least an IP) associated with (or bound to) a DHCP client. Bindings are managed by the DHCP server.
+
+### Client-Server Interaction (DORA)
+* DHCP (D)iscover: DHCP Client broadcast to find available DHCP servers.
+* DHCP (O)ffer: DHCP Server sends DHCP Client a response to the DHCP Discover request. The response contains configuration parameters the client can use.
+* DHCP (R)equest: DHCP Client requests the configuration offered in the DHCP Offer. A DHCP Request can also occur if the DHCP Client wants to confirm or extend a previously offered configuration.
+* DHCP (A)CK: DHCP Server sends client configuration parameters, including the committed network address.
+
+Some other Client-Server Interactions:
+* DHCP NAK: DHCP Server tells DHCP client that their configuration is incorrect (the client is on the wrong subnet) or the lease has expired. 
+* DHCP Decline: DHCP Client declines the offer and tells the DHCP server the address is in use. 
+* DHCP Release: DHCP Client to DHCP server releasing the configuration and canceling the lease.
+* DHCP Inform: DHCP Client to DHCP Server asking for local configuration, the client already has a configured IP from an external source (e.g. static). 
+
+## DHCP MAC Address Filtering
+For more security, you can enable MAC address filtering. This will allow you to specify what MAC addresses are allowed (whitelisted) to get IP addresses or which MAC addresses are explicitly denied (blacklisted) from getting IP addresses. 
+
+
+## DHCP Static Address
+You can associate a MAC address with an IP address on the DHCP server. This means that the host with that MAC address will always be assigned the IP address you associate with the MAC.
