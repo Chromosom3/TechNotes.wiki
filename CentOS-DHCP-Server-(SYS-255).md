@@ -45,6 +45,9 @@ We are going to want to test that our server is working and assigning addresses 
 6. To check if the DHCP server provided you with a lease run `ipconfig /all` and check to see an IP address and note the IP of your DHCP server. It should match with the server you are setting up.
 
 
+***
+
+
 ## DHCP RFC ([RFC-2131](https://tools.ietf.org/html/rfc2131))
 
 ### Terminology
