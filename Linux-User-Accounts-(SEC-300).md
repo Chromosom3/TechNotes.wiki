@@ -16,6 +16,23 @@ Default values are stored in `/etc/default/useradd`
 
 ***
 
+## Creating new group:
+**Command:** `groupadd`
+**Example:** `groupadd marketing`
+
+***
+
+## Ading user to group:
+**Command:** `usermod`
+**Switches:**
+* -aG : Adds a user to a group
+
+**Example:** `usermod -aG marketing bob`
+This adds Bob to the marketing group.
+
+
+***
+
 
 ## Password Information/Policy:
 **Command**: `chage USER`
