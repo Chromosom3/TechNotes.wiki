@@ -1,4 +1,4 @@
-# Linux User Accounts
+# Linux User Accounts & File Permissions
 
 ## Creating new user:
 **Command**: `useradd`
