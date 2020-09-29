@@ -52,7 +52,18 @@ To edit a GPO right-click the GPO and select "Edit". This will open the followin
 
 ![image](https://user-images.githubusercontent.com/36739730/94582672-82c95480-024a-11eb-9320-11779b198496.png)
 
-From here you can go through and configure the options as you see fit. When you set a Computer Configuration that setting will apply to the computer regardless of the user account. These settings are applied when the computer powers on. User configuration settings will be applied to the user account regardless of the system they are on. This is applied to the user at logon. 
+From here you can go through and configure the options as you see fit. When you set a Computer Configuration that setting will apply to the computer regardless of the user account. These settings are applied when the computer powers on. User configuration settings will be applied to the user account regardless of the system they are on. This is applied to the user at logon.  
+
+
+***
+
+
+## Testing Group Policy
+When you create GPOs and link them you are going to want to make sure that the policies are being applied to the systems and working. Below are some commands that you can run to help test Group Policy.
+
+**Commands**:
+* `gpupdate /force`: Will force the computer to fetch the latest Group Policy information. You can add `/boot` to have the computer auto-restart if necessary.
+* `gpresult /r`: This will show the current Group Policy Objects that are being applied to the system. You can specify `/scope computer` or `/scope user` to filter for policies that are specific to the computer or the user.
 
 
 ***
