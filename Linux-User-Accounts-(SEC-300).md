@@ -16,11 +16,13 @@ Default values are stored in `/etc/default/useradd`
 
 ***
 
+
 ## Creating new group:
 **Command:** `groupadd`
 
 **Example:** `groupadd marketing`
 
+This creates the group marketing.
 
 ***
 
