@@ -86,6 +86,26 @@ This adds Bob to the marketing group.
 ***
 
 
+## Changing file/directory owner:
+**Command:** `chown`
+
+**Example:** `chown bob somefile.txt`
+
+This sets Bob as the owner for somefile.txt.
+
+
+***
+
+
+## Changing file/directory group:
+**Command:** `chgrp`
+
+**Example:** `chgrp marketing /marketing/`
+
+This sets the marketing group as the owner group for the marketing folder. 
+
+***
+
 ## Change File/Folder Permissions:
 **Command**: `chmod PATH`
 
