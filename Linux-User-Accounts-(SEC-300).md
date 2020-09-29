@@ -66,6 +66,9 @@ Default values are stored in `/etc/default/useradd`
 
 **Description**: Changes the permissions for a file or folder.  Can either use rwx or numbers for perms. See table below for numbers.
 
-**Example**: `chmod 700 /home/dylan`
+**Examples**: 
+* `chmod 700 /home/dylan` : Makes it so the owner has full read, write, and execute. The owner group and others have no permissions.
+* `chmod o-rwx /home/dylan` : Makes it so other loses all permissions if they have any.
+* `chmod g+rwx /home/dylan` : Makes it so owner group can have full permissions.
 
 ![Image](https://user-images.githubusercontent.com/36739730/92161128-28c9a080-edfe-11ea-8c9a-c9e62450e9e7.png)
