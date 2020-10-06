@@ -3,8 +3,8 @@
 ## Network Configuration on CentOS
 You can configure the network settings on CentOS two different ways. The first is with a utility called nmutil and the second is be editing your network configuration file. First I will cover using nmutil then I will go into editing the config file.
 
-### Using NMUTIL
-To open nmutil simply type `nmutil` and a dialog will appear. On that dialog select edit a connection. Select the dive you want to edit and then select edit. You will want to change your IPv4 (or IPv6 depending on your network setup and use case) configuration from automatic to manual. Next you want to show the configuration for your selected IP version that you are working on. You will specify your address (what this machine will use), the gateway, the DNS servers, and search domain. For this lab the config was similar to the following, the only difference being the search domain. For my system I did dylan.local, where the example has devin.local. Once you have your settings select OK. 
+### Using NMTUIL
+To open nmtuil simply type `nmtuil` and a dialog will appear. On that dialog select edit a connection. Select the dive you want to edit and then select edit. You will want to change your IPv4 (or IPv6 depending on your network setup and use case) configuration from automatic to manual. Next you want to show the configuration for your selected IP version that you are working on. You will specify your address (what this machine will use), the gateway, the DNS servers, and search domain. For this lab the config was similar to the following, the only difference being the search domain. For my system I did dylan.local, where the example has devin.local. Once you have your settings select OK. 
 
 ![CentOSIP](https://user-images.githubusercontent.com/36739730/93723772-80db0380-fb6f-11ea-81b9-1a37a2687914.png)
 
