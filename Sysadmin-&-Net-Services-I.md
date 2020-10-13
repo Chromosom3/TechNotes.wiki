@@ -10,4 +10,5 @@
 <li><a href="https://github.com/Chromosom3/TechNotes/wiki/Password-Hardening-and-SSH-(SEC-300)">Disable Root SSH</a></li>
 <li><a href="https://github.com/Chromosom3/TechNotes/wiki/Linux-User-Accounts-(SEC-300)">Linux User Accounts & File Permissions</a></li>
 <li><a href="https://github.com/Chromosom3/TechNotes/wiki/ADDS-and-Group-Policy-(SYS-255)">ADDS & Group Policy</a></li>
+<li><a href="https://github.com/Chromosom3/TechNotes/wiki/Windows-Server-Core-&-Remote-Server-Administration-Tools-(RSAT)">Windows Server Core & Remote Server Administration Tools (RSAT)</a></li>
 </ul>
