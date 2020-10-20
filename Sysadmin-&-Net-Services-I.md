@@ -11,4 +11,7 @@
 <li><a href="https://github.com/Chromosom3/TechNotes/wiki/Linux-User-Accounts-(SEC-300)">Linux User Accounts & File Permissions</a></li>
 <li><a href="https://github.com/Chromosom3/TechNotes/wiki/ADDS-and-Group-Policy-(SYS-255)">ADDS & Group Policy</a></li>
 <li><a href="https://github.com/Chromosom3/TechNotes/wiki/Windows-Server-Core-&-Remote-Server-Administration-Tools-(RSAT)">Windows Server Core & Remote Server Administration Tools (RSAT)</a></li>
+<li><a href="https://github.com/Chromosom3/TechNotes/wiki/Windows-DHCP-Server-(SYS-255)">Windows DHCP Server</a></li>
+<li><a href="https://github.com/Chromosom3/TechNotes/wiki/Setting-up-Apache-Web-Server-(SYS-255)">Setting up Apache</a></li>
+<li><a href="https://github.com/Chromosom3/TechNotes/wiki/Linux-AD-Integration-(SYS-255)">Linux AD Integration</a></li>
 </ul>
