@@ -26,7 +26,8 @@ Just like with DHCP we will need to allow traffic through the firewall for our s
 * `firewall-cmd --add-service=https --permanent` This will add a firewall rule for port 443 (HTTPS).
 * `firewall-cmd --reload` This will update the firewall to apply the changes.
 * `firewall-cmd --list-services`  This will allow you to see what services are allowed through the firewall.  
-* `firewall-cmd --list-all`  This will allow you to see what services are allowed through the firewall and ports.  
+* `firewall-cmd --list-all`  This will allow you to see what services are allowed through the firewall and ports. 
+* `firewall-cmd --add-port=80/tcp --permanent`  Alternative to the first one. This specifies port instead of service.  
 
 ### Apache on Ubuntu
 * `ufw allow 80/tcp` This will add a firewall rule for port 80 (HTTP).
