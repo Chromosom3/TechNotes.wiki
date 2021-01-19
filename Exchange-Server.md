@@ -56,11 +56,11 @@ Once you have the Exchange server installed you will need to configure it to rec
 
 * The standard user login page will be https://localhost/owa.
 
-6. Once logged into the admin panel select "mail flow" and then accepted domains. From there add a new entry for "lakechamplaintech.com" and set it as "Authoritative"
+6. Once logged into the admin panel select "mail flow" and then accepted domains. From there add a new entry for the root domain and set it as "Authoritative"
 
 * We need to do this since our root forest in Active Directory should be a subdomain of our company domain and we want to receive emails from the root domain name.
 
-7. Next select email address policies. Here we will create a new policy to set users' email addresses to be first.last@lakechamplaintech.com. Create the new policy and set the email address format to match the previously mentioned format.
+7. Next select email address policies. Here we will create a new policy to set users' email addresses to be first.last@rootdomain.com. Create the new policy and set the email address format to match the previously mentioned format.
 
 * Once you create the email address policy you must apply it for it to work.
 
