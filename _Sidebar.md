@@ -24,6 +24,7 @@
 </summary>
 <ul>
 <li><a href="https://github.com/Chromosom3/TechNotes/wiki/Environment-Setup-(SYS-265)">Environment Setup</a></li>
+<li><a href="https://github.com/Chromosom3/TechNotes/wiki/pfSense-DHCP-(SYS-265)">pfSense DHCP<a/></li>
 </ul>
 </details>
 <details>
