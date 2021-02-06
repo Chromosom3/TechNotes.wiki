@@ -14,7 +14,7 @@ subnet 10.0.5.0 netmask 255.255.255.0 {
     option routers 10.0.5.2;    #The default gateway you want to use.
     option subnet-mask 255.255.255.0; #Subnet mask for the network.
     option domain-name “dylan.local”; #Domain name for the network.
-    option domain-name-server 10.0.5.5; #DNS server(s) for the network.
+    option domain-name-servers 10.0.5.5; #DNS server(s) for the network.
     range 10.0.5.100 10.0.5.150; #Address range for the DHCP server to give out.
     default-lease-time 3600; #Default lease time in seconds. This is 1 hour.
     max-lease-time 14400; #Max lease time in seconds. This is 4 hours.
