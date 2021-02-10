@@ -35,6 +35,7 @@ This creates the group marketing.
 
 
 **Example:** `usermod -aG marketing bob`
+The default sudo groups are wheel for CentOS and sudo for Ubuntu.
 
 This adds Bob to the marketing group.
 
