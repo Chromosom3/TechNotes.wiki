@@ -56,6 +56,7 @@ Once you have the Exchange server installed you will need to configure it to rec
 
 * The standard user login page will be https://localhost/owa.
 * If you receive a 403 Error you will need to open the Default Site in IIS, click SSL Settings, and uncheck the box for Require SSL. Then hit apply.
+* If you want to adjust the login format away from "Domain\User" you can go to Servers, virtual directories, then select owa and hit edit. Click authentication and change to username only and select the default domain. 
 
 6. Once logged into the admin panel select "mail flow" and then accepted domains. From there add a new entry for the root domain and set it as "Authoritative"
 
