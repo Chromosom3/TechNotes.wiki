@@ -55,6 +55,7 @@ Once you have the Exchange server installed you will need to configure it to rec
 5. Open the Exchange admin pannel on the Exchange server (https://localhost/ecp).
 
 * The standard user login page will be https://localhost/owa.
+* If you want to adjust localhost to redirect to localhost/owa select the default site in IIS, then HTTP Redirect, then select redirect request. Enter /owa as the redirect then select only request to this directory. 
 * If you receive a 403 Error you will need to open the Default Site in IIS, click SSL Settings, and uncheck the box for Require SSL. Then hit apply.
 * If you want to adjust the login format away from "Domain\User" you can go to Servers, virtual directories, then select owa and hit edit. Click authentication and change to username only and select the default domain. 
 
