@@ -42,7 +42,7 @@ Please follow the steps below in order. 
 
 * "Mailbox role" and "Automatically install Windows Server roles...".
 
-* Use the default install location.
+* Use the default install location (C:\Program Files\Microsoft\Exchage Server\).
 
 * Set your organization as the organization name.
 
