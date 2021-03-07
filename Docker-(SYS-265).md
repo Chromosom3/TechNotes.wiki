@@ -27,7 +27,7 @@ Like the other systems in the environment there will be a named sudo user. To cr
 
 ## Docker Instillation
 
-Before installing Docker the system needs to be up to date, `sudo apt update && sudo apt upgrade -y`. Once the system is up to date use `sudo apt install apt-transport-https ca-certificates curl software-properties-common` to install the prerequisites. Then you will need to add the GPG key for the Docker Repo on your system, `curl -fsSL [https://download.docker.com/linux/ubuntu/gpg](https://download.docker.com/linux/ubuntu/gpg) | sudo apt-key add -`. Then finally add the Docker repo to the APT sources `sudo add-apt-repository "deb [arch=amd64] [https://download.docker.com/linux/ubuntu](https://download.docker.com/linux/ubuntu) focal stable"`. Now install Docker with `apt install docker-ce -y`. Once Docker is installed it will automatically run, use `systemctl status docker` to check its status. 
+Before installing Docker the system needs to be up to date, `sudo apt update && sudo apt upgrade -y`. Once the system is up to date use `sudo apt install apt-transport-https ca-certificates curl software-properties-common` to install the prerequisites. Then you will need to add the GPG key for the Docker Repo on your system, `curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -`. Then finally add the Docker repo to the APT sources `sudo add-apt-repository "deb [arch=amd64] [https://download.docker.com/linux/ubuntu](https://download.docker.com/linux/ubuntu) focal stable"`. Now install Docker with `apt install docker-ce -y`. Once Docker is installed it will automatically run, use `systemctl status docker` to check its status. 
 
 ## Docker Commands
 
