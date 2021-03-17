@@ -13,7 +13,8 @@ network:
       addresses: [10.0.5.12/24]
       gateway4: 10.0.5.2
       nameservers:
-        addresses: [10.0.5.5,1.1.1.1]
+          search: [dylan.local]
+          addresses: [10.0.5.5,1.1.1.1]
   version: 2
 ```
 
