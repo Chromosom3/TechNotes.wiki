@@ -29,6 +29,7 @@
 <li><a href="https://github.com/Chromosom3/TechNotes/wiki/Amazon-EC2-(SYS265)">Amazon EC2<a/></li>
 <li><a href="https://github.com/Chromosom3/TechNotes/wiki/Docker-(SYS-265)">Docker<a/></li>
 <li><a href="https://github.com/Chromosom3/TechNotes/wiki/Git-and-Scripting-(SYS265)">Git and Scripting<a/></li>
+<li><a href="https://github.com/Chromosom3/TechNotes/wiki/Ansible-Automation-(SYS-265)">Ansible Automation<a/></li>
 </ul>
 </details>
 <details>
