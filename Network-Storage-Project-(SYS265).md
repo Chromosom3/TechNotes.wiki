@@ -145,7 +145,7 @@ curl -F file=@/Your-Local-File http://URL/FID?ttl=TIME
 ```
 
 ## Presentation and Demo video:
-watch the video [here](https://drive.google.com/file/d/1X8zCfjoHOIep2W1e2gQeu4IlbmaHWCzs/view?usp=sharing)
+Watch the video [here](https://drive.google.com/file/d/1X8zCfjoHOIep2W1e2gQeu4IlbmaHWCzs/view?usp=sharing)
 
 
 ## Reflection
