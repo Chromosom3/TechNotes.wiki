@@ -160,4 +160,5 @@ Watch the video [here](https://drive.google.com/file/d/1X8zCfjoHOIep2W1e2gQeu4Il
 
 
 ## Reflection
+SeaweedFS seems like a powerful network file system. That being said I don't think I would ever go out of my way to use it. Personally, I'm not of fan of needing to use a filer to manage FIDs to keep track of files. This seems to be focused as more of a backend for other applications and I don't have a use case like that right now. I do like how easy it is to configure replication on the systems though. I also found the SeaweedFS wiki to be helpful when building our cluster and understanding the components. Overall I think I would prefer something that is more user-friendly like a Windows DFS.
  
