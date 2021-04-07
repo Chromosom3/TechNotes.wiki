@@ -31,6 +31,7 @@
 <li><a href="https://github.com/Chromosom3/TechNotes/wiki/Git-and-Scripting-(SYS265)">Git and Scripting<a/></li>
 <li><a href="https://github.com/Chromosom3/TechNotes/wiki/Ansible-Automation-(SYS-265)">Ansible Automation<a/></li>
 <li><a href="https://github.com/Chromosom3/TechNotes/wiki/CentOS-8-(SYS-265)">CentOS 8<a/></li>
+<li><a href="https://github.com/Chromosom3/TechNotes/wiki/Network-Storage-Project-(SYS265)">Network Storage Project<a/></li>
 </ul>
 </details>
 <details>
