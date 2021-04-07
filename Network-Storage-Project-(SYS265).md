@@ -110,15 +110,39 @@ sudo systemctl status
 With seaweed this is a web interface which can be accessed by entering the ip address of the master server on port 9333, so for our environment 
 
 ## Adding files
-The process to add a file to a seaweed server utilizes the curl command. First curl a seaweedFS server 
-
+The process to add a file to a seaweed server utilizes the curl command. First, curl a seaweed master server as shown below. Make sure to replace the IP with your master server IP address. 
+```
+curl http://10.0.5.10:9333/dir/assign
+```
+The command should return an FID and URL variable. You will use those in the next command to upload the file. Use the following command to upload the file to a volume server. 
+```
+curl -F file=@/home/champuser/test.txt http://10.0.5.11:8081/11,01053467242
+curl -F file=@/Your-Local-File http://URL/FID
+```
 
 ## Viewing files
+To access files you use the web GUI mentioned earlier. Continuing from the example above to access the file you would put one of the following URL in the browser. 
+```
+http://10.0.5.11:8081/11,01053467242
+http://10.0.5.11:8081/11/01053467242
+http://10.0.5.11:8081/11/01053467242/test.txt
+```
+These addresses are based on the `http://URL/FID` format and will be unique to each file. 
 
-## Delting files
+## Deleting files
+Deleting a file from SeaweedFS is similar to uploading the file. You will need to run the following `curl` command to delete the file.
+```
+curl -X DELETE http://10.0.5.11:8081/11,01053467242
+curl -X DELETE http://URL/FID
+```
 
 ## Creating temporary files
-
+SeaweedFS allows for time-to-live (TTL) to be attached to files. Once the TTL expires the file will be deleted. For more information on storing a file with TTL view their wiki entry, found [here](https://github.com/chrislusf/seaweedfs/wiki/Store-file-with-a-Time-To-Live). Uploading a file with TTL is similar to uploading a normal file as shown below. 
+```
+curl http://10.0.5.10:9333/dir/assign
+curl -F file=@/home/champuser/test.txt http://10.0.5.11:8081/11,01053467242?ttl=3m
+curl -F file=@/Your-Local-File http://URL/FID?ttl=TIME
+```
 
 ## Presentation and Demo video:
 watch the video [here](https://drive.google.com/file/d/1X8zCfjoHOIep2W1e2gQeu4IlbmaHWCzs/view?usp=sharing)
