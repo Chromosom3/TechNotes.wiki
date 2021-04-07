@@ -107,7 +107,18 @@ sudo systemctl status
 
 ## The seaweed webgui
 
-With seaweed this is a web interface which can be accessed by entering the ip address of the master server on port 9333, so for our environment 
+With seaweed this is a web interface which can be accessed by entering the ip address of the master server on port 9333, so for our environment on a browser navigate to 10.0.5.10:9333, and this is the page.
+
+![web-interface](https://user-images.githubusercontent.com/61421800/113936547-e74f0880-97c5-11eb-8a75-385a745b0110.PNG)
+
+Notice where it says leader 10.0.5.10:9333, this is the master server's ip address. The section "Other Masters" is where other master server's ip addresses would show up, but in our environment, there is only one master server. Under the Topology section is shows the other volume server. It shows what data center they are apart of, what rack they are one, what their ip address, the number of volumes and the volume ids. 
+
+When clicking on one of the volume servers, this is what the page looks like. 
+
+![web-interface-2](https://user-images.githubusercontent.com/61421800/113937168-bfac7000-97c6-11eb-8816-8d11c93a8472.PNG)
+
+This shows the path of the volume, and information on how many GiBbs are free. There is also the Volumes section and shows how many files are apart of a particular volume, how big the files are, the ttl field as well as if the file is read-only or not.
+
 
 ## Adding files
 The process to add a file to a seaweed server utilizes the curl command. First, curl a seaweed master server as shown below. Make sure to replace the IP with your master server IP address. 
