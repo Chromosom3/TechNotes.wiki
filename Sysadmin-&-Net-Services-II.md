@@ -12,5 +12,6 @@
 <li><a href="https://github.com/Chromosom3/TechNotes/wiki/Ansible-Automation-(SYS-265)">Ansible Automation<a/></li>
 <li><a href="https://github.com/Chromosom3/TechNotes/wiki/CentOS-8-(SYS-265)">CentOS 8<a/></li>
 <li><a href="https://github.com/Chromosom3/TechNotes/wiki/Network-Storage-Project-(SYS265)">Network Storage Project<a/></li>
+<li><a href="https://github.com/Chromosom3/TechNotes/wiki/Software-Deployment-with-Group-Policy-(SYS-265)">Software Deployment with Group Policy<a/></li>
 </ul>
 
