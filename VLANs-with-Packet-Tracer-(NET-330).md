@@ -6,16 +6,16 @@
 
 For this lab we used variable length subnetting to create four different subnets, each on its own VLAN. The subnets and VLANs are shown in the table below.  Note not all networks were implemented in this specific lab. 
 
-|                                                            | 
-|------------------------------------------------------------| 
-| VLAN | VLAN_NAME,Hosts Needed,Network,Netmask,Router Address | 
-| 1,Management,250,10.16.10.0/24,255.255.255.0,10.16.10.1    | 
-| 100,FacStaff,200,10.16.11.0/24,255.255.255.0,10.16.11.1    | 
-| 110,Student,450,10.16.8.0/23,255.255.254.0,10.16.8.1       | 
-| 130,StuLab1,35,10.16.12.0/26,255.255.255.192,10.16.12.1    | 
-| 140,StuLab2,35,10.16.12.64/26,255.255.255.192,10.16.12.65  | 
-| 200,StuWireless,900,10.16.0.0/22,255.255.252.0,10.16.0.1   | 
-| 210,FSWireless,650,10.16.4.0/22,255.255.252.0,10.16.4.1    | 
+| VLAN | VLAN_NAME   | Hosts Needed | Network        | Netmask         | Router Address | 
+|------|-------------|--------------|----------------|-----------------|----------------| 
+| 1    | Management  | 250          | 10.16.10.0/24  | 255.255.255.0   | 10.16.10.1     | 
+| 100  | FacStaff    | 200          | 10.16.11.0/24  | 255.255.255.0   | 10.16.11.1     | 
+| 110  | Student     | 450          | 10.16.8.0/23   | 255.255.254.0   | 10.16.8.1      | 
+| 130  | StuLab1     | 35           | 10.16.12.0/26  | 255.255.255.192 | 10.16.12.1     | 
+| 140  | StuLab2     | 35           | 10.16.12.64/26 | 255.255.255.192 | 10.16.12.65    | 
+| 200  | StuWireless | 900          | 10.16.0.0/22   | 255.255.252.0   | 10.16.0.1      | 
+| 210  | FSWireless  | 650          | 10.16.4.0/22   | 255.255.252.0   | 10.16.4.1      | 
+
 
 
 The final network in packet tracer is shown below. 
