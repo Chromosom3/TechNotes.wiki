@@ -8,7 +8,7 @@ For this lab we used variable length subnetting to create four different subnets
 
 |                                                            | 
 |------------------------------------------------------------| 
-| VLAN,VLAN_NAME,Hosts Needed,Network,Netmask,Router Address | 
+| VLAN | VLAN_NAME,Hosts Needed,Network,Netmask,Router Address | 
 | 1,Management,250,10.16.10.0/24,255.255.255.0,10.16.10.1    | 
 | 100,FacStaff,200,10.16.11.0/24,255.255.255.0,10.16.11.1    | 
 | 110,Student,450,10.16.8.0/23,255.255.254.0,10.16.8.1       | 
