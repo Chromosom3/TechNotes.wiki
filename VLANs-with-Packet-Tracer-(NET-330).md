@@ -104,3 +104,4 @@ Make sure to save the running config so you don't lose any settings.
 
 - If you get stuck in a Cisco terminal within packet tracer use Control + Shift + 6 to cancel. This is equivalent to Control + C.
 - You can you the envelope icon on the top bar to ping machines without opening command prompt on the machines
+- You can configure interface ranges by putting the first number dash the last number. Example: fa 0/1-12 will configure Fast Ethernet 1 through 12. 
