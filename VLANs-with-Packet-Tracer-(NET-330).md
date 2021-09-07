@@ -10,7 +10,7 @@ For this lab we used variable length subnetting to create four different subnets
 
 The final network in packet tracer is shown below. 
 
-![Untitled](Lab%202-1%20d45c10bbf8e54e58ad3e07881e3e400a/Untitled.png)
+![Network](https://user-images.githubusercontent.com/36739730/132383181-1be0fb21-7a4e-49d4-a941-961b37189398.png)
 
 ## Cisco Commands
 
