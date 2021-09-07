@@ -26,6 +26,18 @@ The final network in packet tracer is shown below.
 
 During this lab I tried to use the command line interface (CLI) as much as possible. I also copied the commands I would need to run on multiple switches to pace them across the different devices. You can copy multiple commands on multiple lines. When you paste the multiple commands it will run them in order. 
 
+### General CLI Info
+The different CLI command modes are shown in the table below. 
+
+| Prompt | Mode |
+|------|-------------|
+| Router>  | User EXEC Mode |
+| Router#  | Privileged EXEC Mode |
+| Router(config)# | Configuration Mode |
+| Router(config-if)#  | Interface Config Mode |
+| Router(config-router)#  | Router Config Mode |
+| Router(config-line)# | Line Level Config Mode |
+
 ### VLAN Setup
 
 Below are the commands for setting up the VLANs that are universal across all the switches. 
