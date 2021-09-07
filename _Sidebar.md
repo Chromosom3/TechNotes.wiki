@@ -62,5 +62,6 @@
 <a href="https://github.com/Chromosom3/TechNotes/wiki/Network-Design">Network Design</a>
 </summary>
 <ul>
+<li><a href="https://github.com/Chromosom3/TechNotes/wiki/VLANs-with-Packet-Tracer-(NET-330)">VLANs with Packet Tracer</a></li>
 </ul>
 </details>
