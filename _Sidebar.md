@@ -73,6 +73,6 @@
 <a href="https://github.com/Chromosom3/TechNotes/wiki/Network-&-Security-Controls">Network & Security Controls</a>
 </summary>
 <ul>
-<li><a href="https://github.com/Chromosom3/TechNotes/wiki/VLANs-with-Packet-Tracer-(NET-330)">VLANs with Packet Tracer</a></li>
+<li><a href="https://github.com/Chromosom3/TechNotes/wiki/Working-with-VyOS-(SEC-350)">Working with VyOS<a/></li>
 </ul>
 </details>
