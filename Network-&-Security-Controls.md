@@ -1,5 +1,8 @@
 # Network & Security Controls
 
+## Network Topology
+![Network Map](https://user-images.githubusercontent.com/36739730/152257503-e7e5474b-65f6-47a9-b4ec-845e764900ea.png)
+
 
 ## Topics:
 <ul>
