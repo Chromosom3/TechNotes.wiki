@@ -1,4 +1,5 @@
 # Network & Security Controls
+This section of my tech journal is dedicated to my network and security controls class. I took this class my second-semester junior year. 
 
 ## Network Topology
 ### Map
