@@ -1,6 +1,13 @@
 # Network & Security Controls
 This section of my tech journal is dedicated to my network and security controls class. I took this class my second-semester junior year. 
 
+
+## Topics:
+<ul>
+<li><a href="https://github.com/Chromosom3/TechNotes/wiki/Working-with-VyOS-(SEC-350)">Working with VyOS<a/></li>
+<li><a href="https://github.com/Chromosom3/TechNotes/wiki/Setting-Up-Syslog-(SEC-350)">Setting Up Syslog<a/></li>
+</ul>
+
 ## Network Topology
 ### Map
 ![Network Map](https://user-images.githubusercontent.com/36739730/152257503-e7e5474b-65f6-47a9-b4ec-845e764900ea.png)
@@ -14,10 +21,4 @@ This section of my tech journal is dedicated to my network and security controls
 | rw01-dylan | WAN | 10.0.17.37 |
 | web01-dylan | DMZ | 172.16.50.3 |
 | log01-dylan | DMZ | 172.16.50.5 |
-
-## Topics:
-<ul>
-<li><a href="https://github.com/Chromosom3/TechNotes/wiki/Working-with-VyOS-(SEC-350)">Working with VyOS<a/></li>
-<li><a href="https://github.com/Chromosom3/TechNotes/wiki/Setting-Up-Syslog-(SEC-350)">Setting Up Syslog<a/></li>
-</ul>
 
