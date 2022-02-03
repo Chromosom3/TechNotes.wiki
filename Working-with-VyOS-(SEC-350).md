@@ -1,5 +1,3 @@
-# Working with VyOS
-
 ## Intro
 
 VyOS is an open source network operating system based on Debian.
