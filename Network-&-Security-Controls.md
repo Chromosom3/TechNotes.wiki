@@ -1,8 +1,10 @@
 # Network & Security Controls
 
 ## Network Topology
+### Map
 ![Network Map](https://user-images.githubusercontent.com/36739730/152257503-e7e5474b-65f6-47a9-b4ec-845e764900ea.png)
 
+### Table
 |Hostname|Network| IP Address|
 |------|-------------|-------------|
 | fw01-dylan | WAN | 10.0.17.137 |
