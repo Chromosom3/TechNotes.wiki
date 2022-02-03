@@ -102,3 +102,32 @@ save
 ```
 
 This will set up DNS forwarding for the DMZ network only.
+
+## New Users in VyOS
+We will want to create new user accounts for the system. We also want to change the default password for the VyOS user we were given. First, let's create a new user account. To do this we will run the following commands from operational mode. 
+
+```bash
+configure
+set system login user dylan full-name "Dylan Navarro"
+set system login user dylan authentication plaintext-password examplepassword
+commit
+save
+```
+
+In addition to using a password, we can also use ssh keys for authentication. To set this up we will run the following commands. For this example we will be using the ssh key `ssh-rsa AAAAB3NzaC1yc2EAAAABAA...VBD5lKwEWB username@host.example.com` Replace this with your actual public key. Also change `dylan` to the user you want to set the key for.  
+
+```bash
+configure 
+set system login user dylan authentication public-keys rw01-key key AAAAB3NzaC1yc2EAAAABAA...VBD5lKwEWB
+set system login user dylan authentication public-keys rw01-key type ssh-rsa
+commit
+save
+```
+
+If you only wanted to have key-based authentication you can run `set service ssh disable-password-authentication`. 
+
+To reset the password for the default user we can run `set system login user vyos authentication plaintext-password examplepassword` from the configuration mode. 
+
+For more information on VyOS SSH authentication check out these two resources.
+* [VyOS - SSH](https://docs.vyos.io/en/latest/configuration/service/ssh.html#cfgcmd-set-service-ssh-disable-password-authentication)
+* [VyOS - User Management](https://docs.vyos.io/en/latest/configuration/system/login.html#cfgcmd-set-system-login-user-username-authentication-public-keys-identifier-type-type)
