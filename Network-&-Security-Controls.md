@@ -6,6 +6,7 @@ This section of my tech journal is dedicated to my network and security controls
 <ul>
 <li><a href="https://github.com/Chromosom3/TechNotes/wiki/Working-with-VyOS-(SEC-350)">Working with VyOS<a/></li>
 <li><a href="https://github.com/Chromosom3/TechNotes/wiki/Setting-Up-Syslog-(SEC-350)">Setting Up Syslog<a/></li>
+<li><a href="https://github.com/Chromosom3/TechNotes/wiki/Graylog-Setup-(SEC-350)">Graylog Setup<a/></li>
 </ul>
 
 ## Network Topology
