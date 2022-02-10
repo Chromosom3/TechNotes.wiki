@@ -7,6 +7,8 @@ This section of my tech journal is dedicated to my network and security controls
 <li><a href="https://github.com/Chromosom3/TechNotes/wiki/Working-with-VyOS-(SEC-350)">Working with VyOS<a/></li>
 <li><a href="https://github.com/Chromosom3/TechNotes/wiki/Setting-Up-Syslog-(SEC-350)">Setting Up Syslog<a/></li>
 <li><a href="https://github.com/Chromosom3/TechNotes/wiki/Graylog-Setup-(SEC-350)">Graylog Setup<a/></li>
+<li><a href="https://github.com/Chromosom3/TechNotes/wiki/Standardizing-Timezones-(SEC-35)">Standardizing Timezones<a/></li>
+<li><a href="https://github.com/Chromosom3/TechNotes/wiki/Segmentation-(SEC-350)">Segmentation<a/></li>
 </ul>
 
 ## Network Topology
