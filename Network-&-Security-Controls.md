@@ -12,9 +12,9 @@ This section of my tech journal is dedicated to my network and security controls
 </ul>
 
 ## Network Topology
-###Week 4
+### Week 4
 #### Map
-
+![SEC-350-Week4](https://user-images.githubusercontent.com/36739730/154170447-101159a3-8173-4837-ac42-9db6450e37c4.png)
 
 #### Table
 |Hostname|Network| IP Address|
