@@ -12,6 +12,26 @@ This section of my tech journal is dedicated to my network and security controls
 </ul>
 
 ## Network Topology
+###Week 4
+#### Map
+
+
+#### Table
+|Hostname|Network| IP Address|
+|------|-------------|-------------|
+| fw01-dylan | WAN | 10.0.17.137 |
+| | DMZ | 172.16.50.2 |
+| | LAN | 172.16.150.2 |
+| fw-mgmt-dylan | LAN| 172.16.150.3 |
+| | MGMT | 172.16.200.2 |
+| rw01-dylan | WAN | 10.0.17.37 |
+| web01-dylan | DMZ | 172.16.50.3 |
+| log01-dylan | MGMT| 172.16.50.5 |
+| wks01-dylan | LAN | 172.16.150.50 |
+| mgmt01-dylan | MGMT| 172.16.200.11 |
+
+
+### Week 2
 #### Map
 ![Network Map](https://user-images.githubusercontent.com/36739730/152257503-e7e5474b-65f6-47a9-b4ec-845e764900ea.png)
 
