@@ -78,5 +78,6 @@
 <li><a href="https://github.com/Chromosom3/TechNotes/wiki/Graylog-Setup-(SEC-350)">Graylog Setup<a/></li>
 <li><a href="https://github.com/Chromosom3/TechNotes/wiki/Standardizing-Timezones-(SEC-35)">Standardizing Timezones<a/></li>
 <li><a href="https://github.com/Chromosom3/TechNotes/wiki/Segmentation-(SEC-350)">Segmentation<a/></li>
+<li><a href="https://github.com/Chromosom3/TechNotes/wiki/Network-Firewalls-(SEC-350)">Network Firewalls<a/></li>
 </ul>
 </details>
