@@ -1,3 +1,5 @@
+This page is still a WIP. I export my notes from another program and I need to transfer the images and add some more content. 
+
 # Lab3-2
 
 **Segmentation**
