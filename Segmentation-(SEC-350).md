@@ -172,6 +172,8 @@ New-NetFirewallRule -DisplayName "Allow inbound ICMPv4" -Direction Inbound -Prot
 Restart-Computer -Force
 ```
 
+`ssh-keygen -b 4096`
+
 ## Random
 
 ![Untitled](Lab3-2%209177ae76edd74d6c9ade9368d8d2e335/Untitled%2017.png)
