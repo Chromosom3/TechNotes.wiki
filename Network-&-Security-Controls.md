@@ -29,6 +29,7 @@ This section of my tech journal is dedicated to my network and security controls
 | fw-mgmt-dylan | LAN| 172.16.150.3 |
 | | MGMT | 172.16.200.2 |
 | traveler-dylan | WAN | 10.0.17.37 |
+|  | WG | 10.0.99.100 |
 | jump01-dylan | DMZ | 172.16.50.5 |
 | nginx01-dylan | DMZ | 172.16.50.5 |
 | dhcp01-dylan | LAN | 172.16.150.5 |
