@@ -11,6 +11,7 @@ This section of my tech journal is dedicated to my network and security controls
 <li><a href="https://github.com/Chromosom3/TechNotes/wiki/Segmentation-(SEC-350)">Segmentation<a/></li>
 <li><a href="https://github.com/Chromosom3/TechNotes/wiki/Network-Firewalls-(SEC-350)">Network Firewalls<a/></li>
 <li><a href="https://github.com/Chromosom3/TechNotes/wiki/Port-Forwarding-&-Jump-Box-(SEC-350)">Port Forwarding & Jump Box<a/></li>
+<li><a href="https://github.com/Chromosom3/TechNotes/wiki/WireGuard-Remote-Access-(SEC-350)">WireGuard Remote Access<a/></li>
 </ul>
 
 ## Network Topology
