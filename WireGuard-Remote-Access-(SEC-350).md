@@ -62,6 +62,7 @@ set firewall name LAN-to-WG rule 1 state established enable
 # Need to update FW-MGMT too
 ```
 
+
 ## FW-MGMT
 
 Now that the first firewall is fully configured let’s configure the second one to allow remote access to the MGMT system. Luckily this is relatively simple, we will just be duplicating the `WG-to-LAN rule 10` rule from the edge firewall on the `LAN-to-MGMT` firewall. We will also be changing the rule number to 50 so we don’t mess with any of our existing rules. See the changes below. 
@@ -105,3 +106,10 @@ Note: The address is the same as the one set for the peer on the edge firewall. 
 Once the tunnel is configured you can activate the connection. The tunnel should change to active and you should see a screen similar to the one below. To confirm the tunnel is working ping the WireGuard gateway (10.0.99.1). 
 
 ![Active Connection](https://user-images.githubusercontent.com/36739730/160960729-243b5b90-c7aa-4ddb-bfb6-41d1a29abb95.png)
+
+
+## Firewall Configurations
+These are the firewall configurations after all the above changes have been implemented. Not that the private key for the edge firewall has been removed and will need to be regenerated. 
+
+* [Edge01](https://github.com/Chromosom3/TechNotes/blob/main/sec350/edge01-dylan.week9)
+* [FW-MGMT](https://github.com/Chromosom3/TechNotes/blob/main/sec350/fw-mgmt-dylan.week9)
