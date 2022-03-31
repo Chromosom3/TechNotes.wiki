@@ -15,6 +15,32 @@ This section of my tech journal is dedicated to my network and security controls
 </ul>
 
 ## Network Topology
+### Week 9
+#### Map
+![SEC-350-Week9](https://user-images.githubusercontent.com/36739730/160964475-cee8b53d-199d-4fe1-92c2-e80107c3bf0c.png)
+
+#### Table
+|Hostname|Network| IP Address|
+|------|-------------|-------------|
+| fw01-dylan | WAN | 10.0.17.137 |
+| | DMZ | 172.16.50.2 |
+| | LAN | 172.16.150.2 |
+| | WG | 10.0.99.1 |
+| fw-mgmt-dylan | LAN| 172.16.150.3 |
+| | MGMT | 172.16.200.2 |
+| traveler-dylan | WAN | 10.0.17.37 |
+| jump01-dylan | DMZ | 172.16.50.5 |
+| nginx01-dylan | DMZ | 172.16.50.5 |
+| dhcp01-dylan | LAN | 172.16.150.5 |
+| wks01-dylan | LAN | DHCP |
+| log01-dylan | MGMT| 172.16.200.10 |
+| mgmt01-dylan | MGMT| 172.16.200.11 |
+
+
+
+
+
+
 ### Week 4
 #### Map
 ![SEC-350-Week4](https://user-images.githubusercontent.com/36739730/154170447-101159a3-8173-4837-ac42-9db6450e37c4.png)
