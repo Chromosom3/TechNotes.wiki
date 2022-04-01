@@ -22,7 +22,7 @@ This section of my tech journal is dedicated to my network and security controls
 #### Table
 |Hostname|Network| IP Address|
 |------|-------------|-------------|
-| fw01-dylan | WAN | 10.0.17.137 |
+| edge01-dylan | WAN | 10.0.17.137 |
 | | DMZ | 172.16.50.2 |
 | | LAN | 172.16.150.2 |
 | | WG | 10.0.99.1 |
