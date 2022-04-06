@@ -1,5 +1,3 @@
-# Configuring TLS on Nginx
-
 ## Introduction
 
 In this lab, we will be configuring the certificate authority, issuing a certificate, enabling TLS on Nginx, and allowing HTTPS traffic through the firewalls. 
