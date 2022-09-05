@@ -1,5 +1,3 @@
-# Week 1
-
 ## Reflection
 
 This was the first week in the Ethical Hacking and Penetration Testing course. We haven’t gotten into too much hands on work but I expect that to change this following week. Right now we are just setting up our environments and learning the foundation of ethical hacking, which makes sense. The main things we discussed this week was the rules surrounding ethical hacking and then passive recon. For more information see the section below on passive recon. 
