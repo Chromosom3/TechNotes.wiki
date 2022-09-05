@@ -1,4 +1,3 @@
-# Eth. Hacking & Pen. Testing
 This section of my tech journal is dedicated to my ethical hacking and penetration testing I took this class in my first semester of senior year. 
 
 ## Topics:
