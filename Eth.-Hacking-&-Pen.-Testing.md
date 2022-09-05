@@ -1,0 +1,7 @@
+# Eth. Hacking & Pen. Testing
+This section of my tech journal is dedicated to my ethical hacking and penetration testing I took this class in my first semester of senior year. 
+
+## Topics:
+<ul>
+<li><a href="https://github.com/Chromosom3/TechNotes/wiki/Working-with-VyOS-(SEC-350)">Week 1 - Passive Recon<a/></li>
+</ul>
