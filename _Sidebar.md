@@ -84,3 +84,11 @@
 <li><a href="https://github.com/Chromosom3/TechNotes/wiki/Configuring-TLS-on-Nginx-(SEC-350)">Configuring TLS on Nginx<a/></li>
 </ul>
 </details>
+<details>
+<summary>
+<a href="https://github.com/Chromosom3/TechNotes/wiki/Eth.-Hacking-&-Pen.-Testing">Eth. Hacking & Pen. Testing</a>
+</summary>
+<ul>
+<li><a href="https://github.com/Chromosom3/TechNotes/wiki/Week-1---Passive-Recon-(SEC-335)">Week 1 - Passive Recon<a/></li>
+</ul>
+</details>
