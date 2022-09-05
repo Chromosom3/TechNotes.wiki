@@ -3,5 +3,5 @@ This section of my tech journal is dedicated to my ethical hacking and penetrati
 
 ## Topics:
 <ul>
-<li><a href="https://github.com/Chromosom3/TechNotes/wiki/Working-with-VyOS-(SEC-350)">Week 1 - Passive Recon<a/></li>
+<li><a href="https://github.com/Chromosom3/TechNotes/wiki/Week-1---Passive-Recon-(SEC-335)">Week 1 - Passive Recon<a/></li>
 </ul>
