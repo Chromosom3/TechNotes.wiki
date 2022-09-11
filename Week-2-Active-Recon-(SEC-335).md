@@ -1,6 +1,6 @@
 ## Reflection
 
-Working on active recon this week was fun. Seeing how you can use simple tools to get information from hosts was nice. Additionally, I enjoyed working on scripts/”1 liners” to automate some of the processes. I think scripting is very beneficial and I’m glad this class is encouraging the use of scripting. 
+Working on active recon this week was fun. Seeing how you can use simple tools to get information from hosts was nice. Additionally, I enjoyed working on scripts/”1 liners” to automate some of the processes. I think scripting is very beneficial and I’m glad this class is encouraging the use of scripting. I was also surprised by how many flags `nmap` has. I guess that just speaks to how powerful the tool is. 
 
 ## Host Discover
 
