@@ -90,5 +90,6 @@
 </summary>
 <ul>
 <li><a href="https://github.com/Chromosom3/TechNotes/wiki/Week-1---Passive-Recon-(SEC-335)">Week 1 - Passive Recon<a/></li>
+<li><a href="https://github.com/Chromosom3/TechNotes/wiki/Week-2-Active-Recon-(SEC-335)">Week 2 - Active Recon<a/></li>
 </ul>
 </details>
