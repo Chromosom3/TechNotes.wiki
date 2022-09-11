@@ -29,3 +29,48 @@ The final utility that was used was `nmap`. `Nmap` was the clear choice when con
 ```bash
 nmap -sn -n --vv 10.0.5.2-50 | grep -B 1 "Host is up" | awk '/Nmap/{print $5} >> sweep3.txt'
 ```
+
+## Port Scanning
+
+### Nmap
+
+`Nmap` was also used for Lab 2.2. In this additional lab, we dove more into `nmap` and its capabilities. After doing some research I have compiled a list of helpful `nmap` commands below. 
+
+**Specifying Target(s)**: 
+
+```bash
+# Single IP
+nmap 10.0.17.107
+# IP Range
+nmap 10.0.17.100-107
+# Multiple IPs
+nmap 10.0.17.107 10.0.17.108
+# Whole Subnet
+nmap 10.0.17.0/24
+# Exclude a host
+namp 10.0.17.0/24 -exclude 10.0.17.107
+```
+
+**Specifying Port(s)**:
+
+```bash
+# Single Port
+namp 10.0.17.107 -p 3389
+# Port Range
+nmap 10.0.17.107 -p 1-6000
+# Specify TCP or DUP
+nmap 10.0.17.107 -p U:53,T:21
+```
+
+Service/OS Detection: 
+
+```bash
+# Determine the version of the service on running ports
+nmap 10.0.17.107 -sV
+# Enable OS detection, Version detection, script scanning, and traceroute 
+nmap 10.0.17.107 -A
+# Enable OS Deteciton 
+nmap 10.0.17.107 -O
+# Enable script scanning 
+nmap 10.0.17.107 -sC
+```
