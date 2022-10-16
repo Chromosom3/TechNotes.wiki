@@ -1,5 +1,3 @@
-# Week 6 - Password Cracking
-
 ## Week 6 Reflection
 
 This week we began using tools to crack user passwords based on their hashes. This was exciting though it was also quite time-consuming depending on the hardware being used. I have been using a password manager for a few years now and I knew it was important to have random passwords but this lab just illustrated that even more. I typically have my password manager set to use very large passwords and all characters are random. If I had to try and crack one of those passwords I don’t think I’d live long enough to see it get cracked with the hardware I have. 
