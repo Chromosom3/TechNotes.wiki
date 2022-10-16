@@ -94,5 +94,6 @@
 <li><a href="https://github.com/Chromosom3/TechNotes/wiki/Week-3-DNS-Enumeration-(SEC-335)">Week 3 - DNS Enumeration<a/></li>
 <li><a href="https://github.com/Chromosom3/TechNotes/wiki/Week-4-Vulnerability-Detection-(SEC-335)">Week 4 - Vulnerability Detection<a/></li>
 <li><a href="https://github.com/Chromosom3/TechNotes/wiki/Week-5-Password-Guessing-(SEC-335)">Week 5 - Password Guessing<a/></li>
+<li><a href="https://github.com/Chromosom3/TechNotes/wiki/Week-6---Password-Cracking-(SEC-335)">Week 6 - Password Cracking<a/></li>
 </ul>
 </details>
