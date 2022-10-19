@@ -23,6 +23,8 @@ There are three types of configurations in VyOS. The first is the active configu
 
 ## Setting Up VyOS
 
+`install image` from live boot installs it to the disk.
+
 For this lab our VyOS machine will have three network interfaces, each running on a different network. We will set up this machine to route traffic and allow DNS forwarding. The first thing we will need to do is set the system hostname so we know what machine we are working on. To do this run the commands below from the operational mode. 
 
 ```bash
