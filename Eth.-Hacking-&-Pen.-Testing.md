@@ -8,4 +8,5 @@ This section of my tech journal is dedicated to my ethical hacking and penetrati
 <li><a href="https://github.com/Chromosom3/TechNotes/wiki/Week-4-Vulnerability-Detection-(SEC-335)">Week 4 - Vulnerability Detection<a/></li>
 <li><a href="https://github.com/Chromosom3/TechNotes/wiki/Week-5-Password-Guessing-(SEC-335)">Week 5 - Password Guessing<a/></li>
 <li><a href="https://github.com/Chromosom3/TechNotes/wiki/Week-6---Password-Cracking-(SEC-335)">Week 6 - Password Cracking<a/></li>
+<li><a href="https://github.com/Chromosom3/TechNotes/wiki/Week-7--File-Vulnerability-(SEC-335)">Week 7 - File Vulnerability<a/></li>
 </ul>
