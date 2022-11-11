@@ -97,5 +97,6 @@
 <li><a href="https://github.com/Chromosom3/TechNotes/wiki/Week-6---Password-Cracking-(SEC-335)">Week 6 - Password Cracking<a/></li>
 <li><a href="https://github.com/Chromosom3/TechNotes/wiki/Week-7--File-Vulnerability-(SEC-335)">Week 7 - File Vulnerability<a/></li>
 <li><a href="https://github.com/Chromosom3/TechNotes/wiki/Week-8-Reverse-Shells-(SEC-335)">Week 8 - Reverse Shells<a/></li>
+<li><a href="https://github.com/Chromosom3/TechNotes/wiki/Week-9-SQL-Injection-(SEC-335)">Week 9 - SQL Injection<a/></li>
 </ul>
 </details>
