@@ -44,7 +44,7 @@ Note: I ran into issues with the mangling of words. The solution to the issue wa
 
 The dirb command is used to scan a website for various directories. This was used to try and find a hidden page that we could brute force. This isn’t necessarily needed for password wordlists. Though it can be used to generate a list of pages to scan with cewl. The command used for this lab is seen below. 
 
-`dirb -r [http://10.0.5.21/](http://10.0.5.21/) /usr/share/wordlists/dirb/common.txt`
+`dirb http://10.0.5.21/ /usr/share/wordlists/dirb/common.txt -r`
 
 The `-r` flag specifies that the utility should not search recursively. The `http://10.0.5.21/` link is used to specify the site to be crawled. Finally, the ``/usr/share/wordlists/dirb/common.txt`` file path specifies the wordlist used for searching for directories. 
 
