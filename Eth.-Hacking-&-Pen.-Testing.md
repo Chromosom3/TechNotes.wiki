@@ -12,5 +12,6 @@ This section of my tech journal is dedicated to my ethical hacking and penetrati
 <li><a href="https://github.com/Chromosom3/TechNotes/wiki/Floating-Assignment---Pentesting-Lab-(SEC-335)">Floating Assignment - Pentesting Lab<a/></li>
 <li><a href="https://github.com/Chromosom3/TechNotes/wiki/Week-8-Reverse-Shells-(SEC-335)">Week 8 - Reverse Shells<a/></li>
 <li><a href="https://github.com/Chromosom3/TechNotes/wiki/Week-9-SQL-Injection-(SEC-335)">Week 9 - SQL Injection<a/></li>
-<li><a href="https://github.com/Chromosom3/TechNotes/wiki/Linux-Permission-Vulnerabilities-(SEC-335)">Week 10 - Linux Permission Vulnerabilities<a/></li>
+<li><a href="https://github.com/Chromosom3/TechNotes/wiki/Week-10-Linux-Permission-Vulnerabilities-(SEC-335)">Week 10 - Linux Permission Vulnerabilities<a/></li>
+<li><a href="https://github.com/Chromosom3/TechNotes/wiki/Week-11---Metasploit-Framework-(SEC-335)">Week 11 - Metasploit Framework<a/></li>
 </ul>
