@@ -1,5 +1,3 @@
-# ADDS & Group Policy
-
 The two tools you need to work on group policy are:
 * Active Directory Users and Computers 
 * Group Policy Management 
@@ -11,7 +9,7 @@ You will use Active Directory Users and Computers to make user accounts, securit
 
 
 ## Active Directory Users and Computers
-This section will focus on the first of the two above mentioned tools, Active Directory Users and Computers. Once you open Active Directory Users and Computers you should see a screen similar to the one below, just note the domain name and OUs will be different and they may not be expanded. 
+This section will focus on the first of the two above-mentioned tools, Active Directory Users and Computers. Once you open Active Directory Users and Computers you should see a screen similar to the one below, just note the domain name and OUs will be different and they may not be expanded. 
 
 ![image](https://user-images.githubusercontent.com/36739730/94578524-d4bbab80-0245-11eb-979b-33edca386d10.png)
 
@@ -70,4 +68,4 @@ When you create GPOs and link them you are going to want to make sure that the p
 
 
 ## Studying for the Exam
-To prepare for this week's exam I will be reviewing my Tech Journal and updating where I see fit to ensure it contains all the proper information and covers everything I need to know. I will also attempt to rebuild my environment to get more practice. 
+To prepare for this week's exam I will be reviewing my Tech Journal and updating it where I see fit to ensure it contains all the proper information and covers everything I need to know. I will also attempt to rebuild my environment to get more practice. 
