@@ -17,7 +17,7 @@ Default values are stored in `/etc/default/useradd`
 ***
 
 
-## Creating new group:
+## Creating a new group:
 **Command:** `groupadd`
 
 **Example:** `groupadd marketing`
@@ -27,7 +27,7 @@ This creates the group marketing.
 ***
 
 
-## Ading user to group:
+## Adding a user to a group:
 **Command:** `usermod`
 
 **Switches:**
@@ -77,7 +77,7 @@ This adds Bob to the marketing group.
 **Command**: `ls`
 
 **Switched**:
-* -l : List content of directory.
+* -l : List content of a directory.
 * -d : list permissions of the directory.
 
 **Example**: `ls -ld /home/dylan`
@@ -91,7 +91,7 @@ This adds Bob to the marketing group.
 
 **Example:** `chown bob somefile.txt`
 
-This sets Bob as the owner for somefile.txt.
+This sets Bob as the owner of somefile.txt.
 
 
 ***
@@ -109,11 +109,11 @@ This sets the marketing group as the owner group for the marketing folder.
 ## Change File/Folder Permissions:
 **Command**: `chmod PATH`
 
-**Description**: Changes the permissions for a file or folder.  Can either use rwx or numbers for perms. See table below for numbers.
+**Description**: Changes the permissions for a file or folder.  Can either use rwx or numbers for perms. See the table below for numbers.
 
 **Examples**: 
 * `chmod 700 /home/dylan` : Makes it so the owner has full read, write, and execute. The owner group and others have no permissions.
 * `chmod o-rwx /home/dylan` : Makes it so other loses all permissions if they have any.
-* `chmod g+rwx /home/dylan` : Makes it so owner group can have full permissions.
+* `chmod g+rwx /home/dylan` : Makes it so the owner group can have full permissions.
 
 ![Image](https://user-images.githubusercontent.com/36739730/92161128-28c9a080-edfe-11ea-8c9a-c9e62450e9e7.png)
