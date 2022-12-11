@@ -1,7 +1,7 @@
 # Setting up Apache Web Server
 
 ## Installing Apache
-Apache is a FOSS web server. There are alternatives to Apache such as Internet Information Services (IIS) and Nginx. For this lab, we will focus specifically on Apache though the concepts can be applied to other web servers. Before we can do anything with Apache we must install it. On CentOS, you simply use yum to install it, `yum install httpd` note the package is called httpd not Apache. On Ubuntu systems, you would call the package apache2 and use a different package manager to install, `apt install apache2 -y`. Once the package is installed we will want to enable and start the service.
+Apache is a FOSS web server. There are alternatives to Apache such as Internet Information Services (IIS) and Nginx. For this lab, we will focus specifically on Apache though the concepts can be applied to other web servers. Before we can do anything with Apache we must install it. On CentOS, you simply use yum to install it, `yum install httpd` note the package is called httpd, not Apache. On Ubuntu systems, you would call the package apache2 and use a different package manager to install, `apt install apache2 -y`. Once the package is installed we will want to enable and start the service.
 
 ### Apache on CentOS
 * `systemctl enable httpd` This will enable the server to auto-start on boot.
