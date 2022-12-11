@@ -22,5 +22,5 @@ automatic-id-mapping = no
 [Other Entry on this topic](https://github.com/Chromosom3/TechNotes/wiki/CentOS-8-(SYS-265))
 
 ## Login Permissions
-By default domain side access control will be applied. This means that if this was a Windows system and the user is able to log on they are able to log on to this Linux system. If you want to do client-side access control you can do so with the login commands. This will allow you to specify on this local Linux system what AD accounts can and can not connect. For example, you could do `realm deny --all` and then `realm permit user@example.com`. You could also do a group instead of a user account. 
+By default, domain-side access control will be applied. This means that if this was a Windows system and the user is able to log on they are able to log on to this Linux system. If you want to do client-side access control you can do so with the login commands. This will allow you to specify on this local Linux system what AD accounts can and can not connect. For example, you could do `realm deny --all` and then `realm permit user@example.com`. You could also do a group instead of a user account. 
 
