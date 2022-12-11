@@ -2,7 +2,7 @@
 
 ## Instilation & Configuration:
 
-To install the DHCP server on a CentOS system we need to use the yum command. Yum is a package manager just like apt. The command to install the DHCP server using yum is `yum install dhcp`. From there you will see the package begin to install. Once the package is installed you will need to configure it. To configure the DHCP server you need to edit the config file located at `/etc/dhcp/dhcpd.conf`. You can use any text editor to edit this file such as nano or vi, just make sure you have write privileges to the file (sudo or root user). You will want to configure the server similar to the config below. 
+To install the DHCP server on a CentOS system we need to use the yum command. Yum is a package manager just like apt. The command to install the DHCP server using yum is `yum install dhcp`. From there you will see the package begin to install. Once the package is installed you will need to configure it. To configure the DHCP server you need to edit the config file located at `/etc/dhcp/dhcpd.conf`. You can use any text editor to edit this file such as nano or vi, just make sure you have write privileges to the file (sudo or root user). You will want to configure the server similarly to the config below. 
 
 ```
 #
@@ -28,12 +28,12 @@ Now that the DHCP server is configured we will want to start it. To start a serv
 By default, the CentOS firewall will not allow connections for DHCP. To change this we will work with the `firewall-cmd` command. Some use cases of the `firewall-cmd` command are shown below.
 
 * `firewall-cmd --list-all`: Shows all the current firewall rules.
-* `firewall-cmd --add-service=dhcp`: Adds the dhcp service to the firewall temporarily. 
-* `firewall-cmd --add-service=dhcp --permanent`: Adds the dhcp service to the firewall permanently.
+* `firewall-cmd --add-service=dhcp`: Adds the DHCP service to the firewall temporarily. 
+* `firewall-cmd --add-service=dhcp --permanent`: Adds the DHCP service to the firewall permanently.
 * `firewall-cmd --reload`: Reloads the firewall. Need to do this when making changes for them to take effect.
 
 ## Testing and Troubleshooting:
-We are going to want to test that our server is working and assigning addresses in the desired scope. To do this we are going to need a client on the network to test this with. Below are the steps for using a Windows client to test the DHCP server.You can also check the DHCP logs found in `/var/log/messages` using the `grep` command. An example of that would be `sudo cat /var/log/message | grep dhcpd`.
+We are going to want to test that our server is working and assigning addresses in the desired scope. To do this we are going to need a client on the network to test this with. Below are the steps for using a Windows client to test the DHCP server. You can also check the DHCP logs found in `/var/log/messages` using the `grep` command. An example of that would be `sudo cat /var/log/message | grep dhcpd`.
 
 ### Testing With Windows:
 1. Logon to the system.
@@ -42,7 +42,7 @@ We are going to want to test that our server is working and assigning addresses 
 4. If DHCP is not enabled you will need to enable it.
    1) Run the command `netsh interface ip set address "Ethernet0" dhcp`. Note Ehternet0 should be replaced with your network adapter name.
 5. Now we can run `ipconfig /release` and `ipconfig /renew` to release any current DHCP lease and acquire a new one.
-6. To check if the DHCP server provided you with a lease run `ipconfig /all` and check to see an IP address and note the IP of your DHCP server. It should match with the server you are setting up.
+6. To check if the DHCP server provided you with a lease run `ipconfig /all` and check to see an IP address and note the IP of your DHCP server. It should match the server you are setting up.
 
 
 ***
@@ -58,12 +58,12 @@ We are going to want to test that our server is working and assigning addresses 
 
 ### Client-Server Interaction (DORA)
 * **DHCP (D)iscover**: DHCP Client broadcast to find available DHCP servers.
-* **DHCP (O)ffer**: DHCP Server sends DHCP Client a response to the DHCP Discover request. The response contains configuration parameters the client can use.
+* **DHCP (O)ffer**: DHCP Server sends DHCP Client response to the DHCP Discover request. The response contains configuration parameters the client can use.
 * **DHCP (R)equest**: DHCP Client requests the configuration offered in the DHCP Offer. A DHCP Request can also occur if the DHCP Client wants to confirm or extend a previously offered configuration.
 * **DHCP (A)CK**: DHCP Server sends client configuration parameters, including the committed network address.
 
 Some other Client-Server Interactions:
-* **DHCP NAK**: DHCP Server tells DHCP client that their configuration is incorrect (the client is on the wrong subnet) or the lease has expired. 
+* **DHCP NAK**: DHCP Server tells the DHCP client that their configuration is incorrect (the client is on the wrong subnet) or the lease has expired. 
 * **DHCP Decline**: DHCP Client declines the offer and tells the DHCP server the address is in use. 
 * **DHCP Release**: DHCP Client to DHCP server releasing the configuration and canceling the lease.
 * **DHCP Inform**: DHCP Client to DHCP Server asking for local configuration, the client already has a configured IP from an external source (e.g. static). 
