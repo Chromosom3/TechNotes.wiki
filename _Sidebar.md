@@ -102,3 +102,12 @@
 <li><a href="https://github.com/Chromosom3/TechNotes/wiki/Week-11---Metasploit-Framework-(SEC-335)">Week 11 - Metasploit Framework<a/></li>
 </ul>
 </details>
+<details>
+<summary>
+<a href="https://github.com/Chromosom3/TechNotes/wiki/Information-Assurance">Information Assurance</a>
+</summary>
+<ul>
+<li><a href="https://github.com/Chromosom3/TechNotes/wiki/Types-of-Bias-(SEC-345)">Types of Bias<a/></li>
+<li><a href="https://github.com/Chromosom3/TechNotes/wiki/Risk-Management-Framework-(SEC-345)">Risk Management Framework</a></li>
+</ul>
+</details>
