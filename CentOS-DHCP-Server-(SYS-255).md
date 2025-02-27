@@ -1,6 +1,6 @@
 # CentOS DHCP Server
 
-## Instilation & Configuration:
+## installation & Configuration:
 
 To install the DHCP server on a CentOS system we need to use the yum command. Yum is a package manager just like apt. The command to install the DHCP server using yum is `yum install dhcp`. From there you will see the package begin to install. Once the package is installed you will need to configure it. To configure the DHCP server you need to edit the config file located at `/etc/dhcp/dhcpd.conf`. You can use any text editor to edit this file such as nano or vi, just make sure you have write privileges to the file (sudo or root user). You will want to configure the server similarly to the config below. 
 
